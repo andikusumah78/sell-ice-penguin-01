@@ -9,7 +9,7 @@ to a penguin — not with a snow joke, but with property. The cube turns the
 penguin's puddle into prime waterfront property, the seals next door have
 already offered double, and the first cube is free.
 
-> Forget the iceberg — this hand-chipped cube turns your puddle into prime waterfront property, and the seals next door already offered double. First cube's free, the rest is history.
+> Forget the iceberg — this hand-chipped cube turns your puddle into prime waterfront property, and the seals next door already offered double. First cube's free, before the whole colony catches on.
 
 `main.py` (pure Python stdlib, deterministic, no network) writes that line
 to `/output/entry.txt`.

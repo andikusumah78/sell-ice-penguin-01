@@ -9,7 +9,7 @@ import os
 LINE = (
     "Forget the iceberg \u2014 this hand-chipped cube turns your puddle into prime "
     "waterfront property, and the seals next door already offered double. "
-    "First cube's free, the rest is history."
+    "First cube's free, before the whole colony catches on."
 )
 
 
